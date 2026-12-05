@@ -16,9 +16,11 @@ Or use `support/run_server.py` if you have it.
 
 1. Edit `projects.json` and add an entry with `id`, `title`, `status` and `blurb`. Optional fields:
    - `href`: link to the live build. Leave `null` while it's private.
+   - `platform`: where it runs, such as `Windows`, `Android` or `Web`.
+   - `version`: the current version, such as `v1.12.0`.
    - `updated`: `YYYY-MM`, shown as "Updated Oct 2026".
    - `tags`: short stack or topic labels.
-   - `art`: which illustration to draw: `scan`, `resistor`, `download`, `dash` or `noise` (anything else gets a plain placeholder).
+   - `art`: which illustration to draw: `scan`, `resistor`, `download`, `dash`, `drone` or `noise` (anything else gets a plain placeholder).
 2. Optionally put the build under `builds/<name>/` and point `href` at it.
 3. Statuses: `hot` (in progress) · `queued` (up next) · `shipped` · `empty`
 

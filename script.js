@@ -150,6 +150,29 @@
     return out;
   }
 
+  /* A quadcopter from above, with study-plan progress under it */
+  function droneArt() {
+    var rotors = [[62, 54], [138, 54], [62, 130], [138, 130]];
+    var out = "";
+    rotors.forEach(function (r, i) {
+      var tilt = i % 2 ? 1 : -1;
+      out +=
+        '<line class="art-stroke" x1="100" y1="92" x2="' + r[0] + '" y2="' + r[1] + '" stroke-width="3" stroke-linecap="round"/>' +
+        '<circle class="art-faint" cx="' + r[0] + '" cy="' + r[1] + '" r="21" stroke-width="1.5"/>' +
+        '<line class="art-stroke" x1="' + (r[0] - 15) + '" y1="' + (r[1] - 6 * tilt) + '" x2="' + (r[0] + 15) +
+        '" y2="' + (r[1] + 6 * tilt) + '" stroke-width="2.5" stroke-linecap="round"/>' +
+        '<circle class="art-accent" cx="' + r[0] + '" cy="' + r[1] + '" r="3"/>';
+    });
+    out +=
+      '<rect class="art-panel" x="85" y="77" width="30" height="30" rx="8"/>' +
+      '<rect class="art-stroke" x="85" y="77" width="30" height="30" rx="8" stroke-width="2.5"/>' +
+      '<circle class="art-accent" cx="100" cy="84" r="3"/>' +
+      '<text class="art-caption" x="50" y="170">plan day 6 / 28</text>' +
+      '<rect class="art-track" x="50" y="177" width="100" height="5" rx="2.5"/>' +
+      '<rect class="art-accent" x="50" y="177" width="21" height="5" rx="2.5"/>';
+    return out;
+  }
+
   /* An old phone on its side, showing dashboard tiles */
   function dashArt() {
     return (
@@ -183,6 +206,7 @@
     download: downloadArt,
     noise: noiseArt,
     dash: dashArt,
+    drone: droneArt,
   };
 
   function artSvg(name) {
@@ -202,15 +226,15 @@
     return !p.href && (p.status === "queued" || p.status === "empty" || !p.status);
   }
 
-  function renderProject(p, number) {
+  function renderProject(p) {
     var status = STATUS_LABELS[p.status] ? p.status : "empty";
     var slot = isSlot(p);
     var li = document.createElement("li");
     li.className = "project" + (slot ? " project--slot" : "");
 
-    var meta = "";
-    if (!slot) meta += "<span>" + (number < 10 ? "0" : "") + number + "</span>";
-    meta += '<span class="status" data-status="' + status + '">' + STATUS_LABELS[status] + "</span>";
+    var meta = '<span class="status" data-status="' + status + '">' + STATUS_LABELS[status] + "</span>";
+    if (p.platform) meta += '<span class="project-platform">' + escapeHtml(p.platform) + "</span>";
+    if (p.version) meta += "<span>" + escapeHtml(p.version) + "</span>";
     var updated = formatUpdated(p.updated);
     if (updated) meta += "<span>" + updated + "</span>";
 
@@ -226,8 +250,6 @@
       action =
         '<a href="' + escapeHtml(p.href) + '"' + (external ? ' target="_blank" rel="noopener"' : "") + ">" +
         (status === "shipped" ? "Open it" : "Open the build") + (external ? " ↗" : " →") + "</a>";
-    } else if (!slot) {
-      action = '<span class="project-private">Private while in progress</span>';
     }
 
     li.innerHTML =
@@ -258,10 +280,8 @@
 
   function render(projects) {
     list.innerHTML = "";
-    var number = 0;
     projects.forEach(function (p) {
-      if (!isSlot(p)) number++;
-      list.appendChild(renderProject(p, number));
+      list.appendChild(renderProject(p));
     });
     renderTally(projects);
   }

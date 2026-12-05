@@ -1,28 +1,56 @@
 [
   {
+    "id": "ydl",
+    "title": "YDL",
+    "status": "hot",
+    "platform": "Windows",
+    "version": "v1.12.0",
+    "updated": "2026-12",
+    "blurb": "Desktop front end for yt-dlp: paste a link, preview it, and save it as MP4 or as M4A/MP3/Opus/WAV audio. Has a queue, history, playlists, and a smaller Lite build.",
+    "href": null,
+    "tags": ["pyside6", "yt-dlp"],
+    "art": "download"
+  },
+  {
     "id": "phonedash",
     "title": "PhoneDash",
     "status": "hot",
-    "updated": "2026-10",
+    "platform": "Android",
+    "version": "v0.21.3",
+    "updated": "2026-12",
     "blurb": "Turns an old Android phone into a bedside or desk display: swipeable screens of tiles for weather, timers, media controls and device stats, with scheduled dimming. No accounts or tracking.",
     "href": null,
-    "tags": ["android", "kotlin", "jetpack-compose", "widgets"],
+    "tags": ["kotlin", "jetpack-compose", "widgets"],
     "art": "dash"
+  },
+  {
+    "id": "dronepilot",
+    "title": "DronePilot",
+    "status": "hot",
+    "platform": "Web",
+    "updated": "2026-11",
+    "blurb": "Study app for the FAA Part 107 drone pilot test: a 28-day plan, a 39-page study guide with cited sources, 104 spaced-repetition flashcards, and timed mock exams from a 140-question bank.",
+    "href": null,
+    "tags": ["javascript", "spaced-repetition", "part-107"],
+    "art": "drone"
   },
   {
     "id": "astrascan",
     "title": "AstraScan",
     "status": "hot",
+    "platform": "Windows",
     "updated": "2026-10",
     "blurb": "Walk an Orbbec Astra Pro around an object or a room and get a colored 3D mesh out. Live tracking, loop closure, a background build queue, and STL/OBJ/GLB export for printing.",
     "href": null,
-    "tags": ["3d-scanning", "open3d", "rgb-d", "windows"],
+    "tags": ["3d-scanning", "open3d", "rgb-d"],
     "art": "scan"
   },
   {
     "id": "resistor",
     "title": "ResistOR",
     "status": "hot",
+    "platform": "Windows",
+    "version": "v0.1.0",
     "updated": "2026-10",
     "blurb": "Reads resistor values from their color bands, in a photo or a live camera feed. Finds every resistor in view, even on a breadboard, and locks a reading once frames agree.",
     "href": null,
@@ -30,19 +58,10 @@
     "art": "resistor"
   },
   {
-    "id": "ydl",
-    "title": "YDL",
-    "status": "hot",
-    "updated": "2026-10",
-    "blurb": "Desktop front end for yt-dlp: paste a link, preview it, and save it as MP4 or as M4A/MP3/Opus/WAV audio. Has a queue, history, playlists, and a smaller Lite build.",
-    "href": null,
-    "tags": ["pyside6", "yt-dlp", "desktop"],
-    "art": "download"
-  },
-  {
     "id": "seed-static",
     "title": "STATIC",
     "status": "shipped",
+    "platform": "Web",
     "updated": "2026-08",
     "blurb": "Canvas field, scroll theater, Web Audio. The first prototype parked here, now living in its own repo.",
     "href": "https://ckyb63.github.io/totally-static/",

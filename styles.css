@@ -267,9 +267,8 @@ a {
   text-decoration-color: currentColor;
 }
 
-.project-private {
-  color: var(--muted);
-  font-weight: 400;
+.project-platform {
+  color: var(--ink);
 }
 
 /* An open slot is a lighter, dashed entry with no art */
@@ -336,7 +335,7 @@ a {
 
   .project-art {
     aspect-ratio: auto;
-    height: 11rem;
+    height: 9rem;
   }
 }
 

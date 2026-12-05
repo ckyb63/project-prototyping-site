@@ -150,22 +150,6 @@
     return out;
   }
 
-  /* A camera crosshair over colored shapes, with the named reading below */
-  function swatchArt() {
-    return (
-      '<circle cx="70" cy="76" r="34" fill="#e9c46a"/>' +
-      '<circle cx="128" cy="88" r="40" fill="#2a9d8f"/>' +
-      '<circle cx="90" cy="122" r="24" fill="#e76f51"/>' +
-      '<circle cx="128" cy="88" r="13" fill="none" stroke="#fff" stroke-width="2.5"/>' +
-      '<path d="M128 69v10M128 97v10M109 88h10M137 88h10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>' +
-      '<circle cx="64" cy="70" r="5" fill="#fff" stroke="#15171a" stroke-width="1.5"/>' +
-      '<rect class="art-panel" x="30" y="150" width="140" height="30" rx="6"/>' +
-      '<rect x="38" y="157" width="16" height="16" rx="3" fill="#2a9d8f"/>' +
-      '<text class="art-name" x="62" y="170">Teal</text>' +
-      '<text class="art-caption" x="162" y="169" text-anchor="end">#2A9D8F</text>'
-    );
-  }
-
   /* An old phone on its side, showing dashboard tiles */
   function dashArt() {
     return (
@@ -198,7 +182,6 @@
     resistor: resistorArt,
     download: downloadArt,
     noise: noiseArt,
-    swatch: swatchArt,
     dash: dashArt,
   };
 

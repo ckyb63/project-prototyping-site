@@ -18,7 +18,7 @@ Or use `support/run_server.py` if you have it.
    - `href`: link to the live build. Leave `null` while it's private.
    - `updated`: `YYYY-MM`, shown as "Updated Oct 2026".
    - `tags`: short stack or topic labels.
-   - `art`: which illustration to draw: `scan`, `swatch`, `resistor`, `download`, `dash` or `noise` (anything else gets a plain placeholder).
+   - `art`: which illustration to draw: `scan`, `resistor`, `download`, `dash` or `noise` (anything else gets a plain placeholder).
 2. Optionally put the build under `builds/<name>/` and point `href` at it.
 3. Statuses: `hot` (in progress) · `queued` (up next) · `shipped` · `empty`
 

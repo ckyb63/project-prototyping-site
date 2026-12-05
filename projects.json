@@ -20,16 +20,6 @@
     "art": "scan"
   },
   {
-    "id": "huehuhwhat",
-    "title": "HueHuhWhat",
-    "status": "hot",
-    "updated": "2026-10",
-    "blurb": "Android app that helps color-blind people name colors: point the camera, read the color in large text or hear it spoken. Pin extra points, freeze a frame; everything runs on-device.",
-    "href": null,
-    "tags": ["android", "kotlin", "camerax", "accessibility"],
-    "art": "swatch"
-  },
-  {
     "id": "resistor",
     "title": "ResistOR",
     "status": "hot",

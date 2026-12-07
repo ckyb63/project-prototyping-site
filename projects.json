@@ -24,6 +24,18 @@
     "art": "dash"
   },
   {
+    "id": "ydp",
+    "title": "YDP",
+    "status": "hot",
+    "platform": "Windows",
+    "version": "v0.10.2",
+    "updated": "2026-12",
+    "blurb": "Lightweight YouTube Music client for Windows, built on WebView2 instead of a bundled browser. Adds an equalizer, synced lyrics, Discord status, local music, a yt-dlp downloader and a taskbar media widget.",
+    "href": null,
+    "tags": ["c#", ".net", "webview2"],
+    "art": "player"
+  },
+  {
     "id": "dronepilot",
     "title": "DronePilot",
     "status": "hot",

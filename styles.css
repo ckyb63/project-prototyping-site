@@ -316,6 +316,7 @@ a {
 .art-accent-stroke { fill: none; stroke: var(--accent); }
 .art-faint { fill: none; stroke: var(--line-strong); }
 .art-track { fill: var(--line); }
+.art-hole { fill: var(--surface); }
 .art-panel { fill: var(--bg); stroke: var(--line); }
 .art-name { fill: currentColor; font-family: var(--font); font-size: 13px; font-weight: 600; }
 .art-clock { fill: currentColor; font-family: var(--font); font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }

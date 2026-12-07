@@ -173,6 +173,28 @@
     return out;
   }
 
+  /* A music player: cover, track progress and controls */
+  function playerArt() {
+    return (
+      '<rect class="art-accent" x="40" y="40" width="52" height="52" rx="8"/>' +
+      '<circle cx="66" cy="66" r="15" fill="none" stroke="#fff" stroke-width="2" opacity="0.9"/>' +
+      '<circle cx="66" cy="66" r="3" fill="#fff"/>' +
+      '<rect class="art-ink" x="104" y="52" width="56" height="7" rx="3.5" opacity="0.85"/>' +
+      '<rect class="art-ink" x="104" y="66" width="36" height="6" rx="3" opacity="0.3"/>' +
+      '<rect class="art-track" x="40" y="112" width="120" height="4" rx="2"/>' +
+      '<rect class="art-accent" x="40" y="112" width="52" height="4" rx="2"/>' +
+      '<circle class="art-ink" cx="92" cy="114" r="5"/>' +
+      '<text class="art-caption" x="40" y="132">1:52</text>' +
+      '<text class="art-caption" x="160" y="132" text-anchor="end">3:58</text>' +
+      '<path class="art-ink" d="M78 145 L67 152 L78 159 Z"/>' +
+      '<rect class="art-ink" x="63" y="145" width="2.5" height="14" rx="1"/>' +
+      '<circle class="art-ink" cx="100" cy="152" r="14"/>' +
+      '<path class="art-hole" d="M96 145 L107 152 L96 159 Z"/>' +
+      '<path class="art-ink" d="M122 145 L133 152 L122 159 Z"/>' +
+      '<rect class="art-ink" x="134.5" y="145" width="2.5" height="14" rx="1"/>'
+    );
+  }
+
   /* An old phone on its side, showing dashboard tiles */
   function dashArt() {
     return (
@@ -207,6 +229,7 @@
     noise: noiseArt,
     dash: dashArt,
     drone: droneArt,
+    player: playerArt,
   };
 
   function artSvg(name) {
